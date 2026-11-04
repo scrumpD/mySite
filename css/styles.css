@@ -1,0 +1,81 @@
+ :root[data-theme="dark"] {
+   --pico-background-color: #000;
+   --pico-color: #d4d4d4;
+   --pico-primary: #4da3ff;
+   --pico-primary-hover: #9acbff;
+   --pico-primary-underline: transparent;
+   --pico-font-size: 100%;
+   --pico-text-underline-offset: .2em;
+ }
+
+ body {
+   background: linear-gradient(90deg, #0b0b0b 0%, #000000 100%);
+   background-attachment: fixed;
+   min-height: 100vh;
+ }
+
+ h1,
+ .brand {
+   font-family: "VT323", monospace;
+   font-weight: 400;
+ }
+
+ h1 {
+   --pico-font-weight: 400;
+   font-size: 1.75rem;
+   line-height: 1.0;
+   color: #fff;
+ }
+
+ header nav {
+   border: 2px solid #fff;
+   padding: .5rem 1.5rem;
+   margin-top: .5rem;
+   box-shadow: 0px 0px 2px 2px #454545
+  }
+
+  blockquote {
+    font-family: "Wittgenstein", serif;
+    font-size: medium; 
+  }
+
+ header nav ul:last-child a,
+ footer a {
+   font-family: "VT323", monospace;
+   font-size: 1.25rem;
+ }
+
+ .brand {
+   font-size: 1.75rem;
+   color: #fff;
+   text-decoration: none;
+   display: inline-flex;
+   align-items: center;
+   gap: 4.5rem;
+ }
+
+ .brand-icon {
+   height: 1.6 rem;
+   width: 4.0rem;
+   image-rendering: pixelated;
+ }
+
+ footer {
+   border-top: 4px solid #2c2c2c;
+   margin-top: 3rem;
+   text-align: center;
+ }
+
+ footer a {
+   margin: 0.6rem;
+ }
+
+ p {
+   font-family: "Wittgenstein", serif;
+   font-size: medium;
+   line-height: 1.75;
+ }
+
+ .container {
+   max-width: 45rem
+ }
