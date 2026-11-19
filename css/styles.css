@@ -1,91 +1,94 @@
- :root[data-theme="dark"] {
-   --pico-background-color: #000;
-   --pico-color: #d4d4d4;
-   --pico-primary: #28dc97;
-   --pico-primary-hover: #9acbff;
-   --pico-primary-underline: transparent;
-   --pico-font-size: 100%;
-   --pico-text-underline-offset: .2em;
- }
+:root[data-theme="dark"] {
+	--pico-background-color: #000;
+	--pico-color: #d4d4d4;
+	--pico-primary: #28dc97;
+	--pico-primary-hover: #9acbff;
+	--pico-primary-underline: transparent;
+	--pico-font-size: 100%;
+	--pico-text-underline-offset: .2em;
+}
 
- body {
-   background: linear-gradient(90deg, #0b0b0b 0%, #000000 100%);
-   background-attachment: fixed;
-   min-height: 100vh;
- }
+body {
+	background: linear-gradient(90deg, #0b0b0b 0%, #000000 100%);
+	background-attachment: fixed;
+	min-height: 100vh;
+}
 
- h1,
- .brand {
-   font-family: "VT323", monospace;
-   font-weight: 400;
- }
+h1,
+.brand {
+	font-family: "VT323", monospace;
+	font-weight: 400;
+}
 
- h1 {
-   --pico-font-weight: 400;
-   font-size: 1.75rem;
-   line-height: 1.0;
-   color: #fff;
- }
+h1 {
+	--pico-font-weight: 400;
+	font-size: 1.75rem;
+	line-height: 1.0;
+	color: #fff;
+}
 
- header nav {
-   border: 2px solid #fff;
-   padding: .5rem 1.5rem;
-   margin-top: .5rem;
-   box-shadow: 0px 0px 2px 2px #454545
-  }
+header nav {
+	border: 2px solid #ffffff;
+	padding: .5rem 1.5rem;
+	margin-top: .5rem;
+	box-shadow: 0px 0px 2px 2px #454545
+}
 
-  article {
-    font-family: "Wittgenstein", serif;
-    font-size: medium; 
-  }
 
-  blockquote {
-    font-family: "Wittgenstein", serif;
-    font-size: medium; 
-  }
+article {
+	font-family: "Wittgenstein", serif;
+	font-size: medium;	
+	border: 2px solid #ffffff;
+	border-style: inset;
+	border-radius: 0px; 
+}
 
- header nav ul:last-child a,
- footer a {
-   font-family: "VT323", monospace;
-   font-size: 1.25rem;
- }
+blockquote {
+	font-family: "Wittgenstein", serif;
+	font-size: medium; 
+}
 
- .brand {
-   font-size: 1.75rem;
-   color: #fff;
-   text-decoration: none;
-   display: inline-flex;
-   align-items: center;
-   gap: 4.5rem;
- }
+footer a {
+	font-family: "VT323", monospace;
+	font-size: 1.25rem;
+}
 
- .brand-icon {
-   height: 1.6 rem;
-   width: 4.0rem;
-   image-rendering: pixelated;
- }
+.brand {
+	font-size: 1.75rem;	
+	text-decoration: none;
+	display: inline-flex;
+	align-items: center;
+	gap: 4.5rem;
+}
 
- footer {
-   border-top: 4px solid #2c2c2c;
-   margin-top: 3rem;
-   text-align: center;
- }
+.brand-icon {
+	height: 2rem; 
+	width: 4rem; 
+	image-rendering: pixelated; 
+}
 
- footer a {
-   margin: 0.6rem;
- }
+footer {
+	border-top: 4px solid #2c2c2c;
+	margin-top: 3rem;
+	text-align: center;
+	image-rendering: pixelated; 
+}
 
- p {
-   font-family: "Wittgenstein", serif;
-   font-size: medium;
-   line-height: 1.75;
- }
+footer a {
+	margin: 0.6rem;
+}
 
- .blog-card h3{
-  font-family: "VT323", monospace;
-  font-weight: 400;
- }
+p {
+	font-family: "Wittgenstein", serif;
+	font-size: medium;
+	line-height: 1.75;
+}
 
- .container {
-   max-width: 45rem
- }
+.blog-card h3{
+	font-family: "VT323", monospace;
+	font-weight: 400;
+}
+
+.container {
+	max-width: 45rem
+}
