@@ -146,27 +146,29 @@ footer.container::before {
 }
 
 footer a {
+	display: inline-block;
 	font-family: "VT323", monospace;
 	font-size: 1.25rem;
 	margin: 1.25rem;
+	border-bottom: none !important;
+}
+
+footer a:hover {
+	border-bottom: none !important;
 }
 
 footer img {
-	width: auto;
-	height: auto;
+	width: 25px;
+	height: 25px;
 	image-rendering: pixelated;
+	filter: drop-shadow(1px 1px 1px black); 
+	transition: transform 0.25s ease, filter 0.25s ease;
 }
 
-p {
-	font-size: medium;
-	line-height: 1.75;
-	text-shadow: 1px 1px 1px black;
-}
-
-p a, a
-{
-	--pico-text-decoration: none; 
-	text-decoration: none !important; 
+footer a:hover img,
+footer a:focus-visible img {
+	transform: scale(1.2);
+	filter: drop-shadow(1px 1px 1px black) drop-shadow(0 0 3px var(--pico-primary-hover));
 }
 
 p a:hover, a:hover {
